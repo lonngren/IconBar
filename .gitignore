@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# SwiftPM
+.swiftpm/
+Package.resolved
+
+# 编译产物
+*.app
+
+# WorkBuddy 本地工作数据
+.workbuddy/
