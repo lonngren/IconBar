@@ -8,13 +8,33 @@
 
 /* Begin PBXBuildFile section */
 		AB1000000000000000000001 /* IconBarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB2000000000000000000001 /* IconBarApp.swift */; };
+		AB1000000000000000000006 /* FlashTransfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB2000000000000000000006 /* FlashTransfer.swift */; };
+		AB1000000000000000000007 /* FFmpegConvert.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB2000000000000000000007 /* FFmpegConvert.swift */; };
+		AB1000000000000000000008 /* AppleMusicMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB2000000000000000000008 /* AppleMusicMonitor.swift */; };
+		AB1000000000000000000009 /* LyricsService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB2000000000000000000009 /* LyricsService.swift */; };
+		AB1000000000000000000010 /* LyricsDisplay.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB2000000000000000000010 /* LyricsDisplay.swift */; };
+		AB1000000000000000000011 /* MenuBarMarqueeLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB2000000000000000000011 /* MenuBarMarqueeLabel.swift */; };
+		AB1000000000000000000012 /* MenuBarMarqueeLabelCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB2000000000000000000012 /* MenuBarMarqueeLabelCell.swift */; };
 		AB1000000000000000000004 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AB2000000000000000000005 /* Assets.xcassets */; };
+		AB1000000000000000000013 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB2000000000000000000013 /* Theme.swift */; };
+		AB1000000000000000000014 /* ClipboardHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB2000000000000000000014 /* ClipboardHistory.swift */; };
+		AB1000000000000000000015 /* ClipboardExplosion.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB2000000000000000000015 /* ClipboardExplosion.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		AB2000000000000000000001 /* IconBarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IconBarApp.swift; sourceTree = "<group>"; };
+		AB2000000000000000000006 /* FlashTransfer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlashTransfer.swift; sourceTree = "<group>"; };
+		AB2000000000000000000007 /* FFmpegConvert.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FFmpegConvert.swift; sourceTree = "<group>"; };
+		AB2000000000000000000008 /* AppleMusicMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleMusicMonitor.swift; sourceTree = "<group>"; };
+		AB2000000000000000000009 /* LyricsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LyricsService.swift; sourceTree = "<group>"; };
+		AB2000000000000000000010 /* LyricsDisplay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LyricsDisplay.swift; sourceTree = "<group>"; };
+		AB2000000000000000000011 /* MenuBarMarqueeLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarMarqueeLabel.swift; sourceTree = "<group>"; };
+		AB2000000000000000000012 /* MenuBarMarqueeLabelCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarMarqueeLabelCell.swift; sourceTree = "<group>"; };
 		AB2000000000000000000004 /* IconBar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IconBar.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AB2000000000000000000005 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AB2000000000000000000013 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		AB2000000000000000000014 /* ClipboardHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardHistory.swift; sourceTree = "<group>"; };
+		AB2000000000000000000015 /* ClipboardExplosion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardExplosion.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -40,6 +60,16 @@
 			isa = PBXGroup;
 			children = (
 				AB2000000000000000000001 /* IconBarApp.swift */,
+				AB2000000000000000000013 /* Theme.swift */,
+				AB2000000000000000000014 /* ClipboardHistory.swift */,
+				AB2000000000000000000015 /* ClipboardExplosion.swift */,
+				AB2000000000000000000006 /* FlashTransfer.swift */,
+				AB2000000000000000000007 /* FFmpegConvert.swift */,
+				AB2000000000000000000008 /* AppleMusicMonitor.swift */,
+				AB2000000000000000000009 /* LyricsService.swift */,
+				AB2000000000000000000010 /* LyricsDisplay.swift */,
+				AB2000000000000000000011 /* MenuBarMarqueeLabel.swift */,
+				AB2000000000000000000012 /* MenuBarMarqueeLabelCell.swift */,
 				AB2000000000000000000005 /* Assets.xcassets */,
 			);
 			path = IconBar;
@@ -123,6 +153,16 @@
 			buildActionMask = 2147483647;
 			files = (
 				AB1000000000000000000001 /* IconBarApp.swift in Sources */,
+				AB1000000000000000000013 /* Theme.swift in Sources */,
+				AB1000000000000000000014 /* ClipboardHistory.swift in Sources */,
+				AB1000000000000000000015 /* ClipboardExplosion.swift in Sources */,
+				AB1000000000000000000006 /* FlashTransfer.swift in Sources */,
+				AB1000000000000000000007 /* FFmpegConvert.swift in Sources */,
+				AB1000000000000000000008 /* AppleMusicMonitor.swift in Sources */,
+				AB1000000000000000000009 /* LyricsService.swift in Sources */,
+				AB1000000000000000000010 /* LyricsDisplay.swift in Sources */,
+				AB1000000000000000000011 /* MenuBarMarqueeLabel.swift in Sources */,
+				AB1000000000000000000012 /* MenuBarMarqueeLabelCell.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -174,7 +214,10 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.1.10;
+				CURRENT_PROJECT_VERSION = 1.1.10;
 				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "IconBar 需要读取 Apple Music 正在播放的歌曲，以便显示歌词。";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -193,7 +236,10 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.1.10;
+				CURRENT_PROJECT_VERSION = 1.1.10;
 				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "IconBar 需要读取 Apple Music 正在播放的歌曲，以便显示歌词。";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",

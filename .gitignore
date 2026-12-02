@@ -17,3 +17,6 @@ Package.resolved
 
 # WorkBuddy 本地工作数据
 .workbuddy/
+
+# 分发产物
+*.dmg
